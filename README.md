@@ -6,7 +6,7 @@ Senior Red Team Operator and security researcher focused on vulnerability resear
 
 ### Research
 
-Credited with 29 published CVEs and 7 further GitHub security advisories in open-source and commercial software, covering unsafe deserialization, code injection, OS command injection, path traversal and memory-safety bugs in scientific libraries, desktop applications and native code. Advisories are published on [r3vpwnx.space](https://r3vpwnx.space) once disclosure windows close.
+Credited with 30 published CVEs and 7 further GitHub security advisories in open-source and commercial software, covering unsafe deserialization, code injection, OS command injection, path traversal and memory-safety bugs in scientific libraries, desktop applications and native code. Advisories are published on [r3vpwnx.space](https://r3vpwnx.space) once disclosure windows close.
 
 Current interests: native and desktop application security, web applications, Active Directory, and AI/LLM security (agents, MCP tool integrations, RAG pipelines).
 
@@ -14,6 +14,7 @@ Current interests: native and desktop application security, web applications, Ac
 
 | ID | Project | Vulnerability |
 | --- | --- | --- |
+| [CVE-2026-138444](https://www.cve.org/CVERecord?id=CVE-2026-138444) | CHGNet | Unsafe model-file deserialization (torch.load) leading to RCE |
 | [CVE-2026-137999](https://www.cve.org/CVERecord?id=CVE-2026-137999) | JSONSchema2PoPo2 | Code injection via unescaped schema defaults in generated classes |
 | [CVE-2026-137998](https://www.cve.org/CVERecord?id=CVE-2026-137998) | Detoxify | Unsafe checkpoint deserialization (torch.load) leading to RCE |
 | [CVE-2026-137997](https://www.cve.org/CVERecord?id=CVE-2026-137997) | HCIPy | Pickle deserialization when reading field, grid or mode-basis files |

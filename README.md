@@ -29,7 +29,7 @@ Current interests: native and desktop application security, web applications, Ac
 | [CVE-2026-123095](https://www.cve.org/CVERecord?id=CVE-2026-123095) | mpv | Playlist entry injection via `ytdl_hook` newlines |
 | [CVE-2026-120252](https://www.cve.org/CVERecord?id=CVE-2026-120252) | imagecodecs | Stack buffer overflow in the lossless JPEG decoder |
 
-Every CVE and advisory, with database links: [r3vpwnx/security-research](https://github.com/r3vpwnx/security-research/blob/main/CVES.md).
+Every CVE and advisory, with database links: [r3vpwnx/security-research](https://github.com/r3vpwnx/security-research#cves).
 
 ### Exploit development
 

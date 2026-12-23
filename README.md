@@ -6,7 +6,7 @@ Senior Red Team Operator and security researcher focused on vulnerability resear
 
 ### Research
 
-Credited with 50+ published CVEs and 27 GitHub security advisories in open-source and commercial software, covering unsafe deserialization, code injection, OS command injection, path traversal and memory-safety bugs in scientific libraries, desktop applications and native code. Advisories are published on [r3vpwnx.space](https://r3vpwnx.space) once disclosure windows close.
+Credited with 50+ published CVEs and 31 GitHub security advisories in open-source and commercial software, covering unsafe deserialization, code injection, OS command injection, path traversal and memory-safety bugs in scientific libraries, desktop applications and native code. Advisories are published on [r3vpwnx.space](https://r3vpwnx.space) once disclosure windows close.
 
 Current interests: native and desktop application security, web applications, Active Directory, and AI/LLM security (agents, MCP tool integrations, RAG pipelines).
 
@@ -14,6 +14,7 @@ Current interests: native and desktop application security, web applications, Ac
 
 | ID | Project | Vulnerability |
 | --- | --- | --- |
+| [GHSA-mwm3-mp5m-m3g6](https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-mwm3-mp5m-m3g6) | SkillTree&nbsp;/&nbsp;skills-service&nbsp;(National&nbsp;Security&nbsp;Agency) | Any signed-in user takes admin over any project, quiz or global badge through the admin-group "remove" endpoint |
 | [GHSA-gj23-q73w-3hp4](https://github.com/HHS/Head-Start-TTADP/security/advisories/GHSA-gj23-q73w-3hp4) | Head&nbsp;Start&nbsp;TTADP&nbsp;(US&nbsp;HHS) | Low-privilege SQL injection giving full database read and write, plus cross-region IDOR |
 | [CVE-2026-129855](https://www.cve.org/CVERecord?id=CVE-2026-129855) / [CVE-2026-129854](https://www.cve.org/CVERecord?id=CVE-2026-129854) | RedAmon | Unauthenticated root shell over the terminal WebSocket, plus cross-tenant control of agent sessions |
 | [CVE-2026-154724](https://www.cve.org/CVERecord?id=CVE-2026-154724) | Agentica | AI agent sandbox escape via a nested repository's `core.fsmonitor` |

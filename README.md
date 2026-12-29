@@ -14,6 +14,7 @@ Current interests: native and desktop application security, web applications, Ac
 
 | ID | Project | Vulnerability |
 | --- | --- | --- |
+| [GHSA-qvgh-w9q6-x2jc](https://github.com/nasa-jpl/mango-ingest/security/advisories/GHSA-qvgh-w9q6-x2jc) | mango-ingest&nbsp;(NASA&nbsp;JPL) | Unauthenticated SQL injection to remote code execution via an unvalidated version table name reaching a superuser database role |
 | [GHSA-mwm3-mp5m-m3g6](https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-mwm3-mp5m-m3g6) | SkillTree&nbsp;/&nbsp;skills-service&nbsp;(National&nbsp;Security&nbsp;Agency) | Any signed-in user takes admin over any project, quiz or global badge through the admin-group "remove" endpoint |
 | [GHSA-gj23-q73w-3hp4](https://github.com/HHS/Head-Start-TTADP/security/advisories/GHSA-gj23-q73w-3hp4) | Head&nbsp;Start&nbsp;TTADP&nbsp;(US&nbsp;HHS) | Low-privilege SQL injection giving full database read and write, plus cross-region IDOR |
 | [CVE-2026-129855](https://www.cve.org/CVERecord?id=CVE-2026-129855) / [CVE-2026-129854](https://www.cve.org/CVERecord?id=CVE-2026-129854) | RedAmon | Unauthenticated root shell over the terminal WebSocket, plus cross-tenant control of agent sessions |

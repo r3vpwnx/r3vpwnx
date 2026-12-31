@@ -30,6 +30,7 @@ Current interests: native and desktop application security, web applications, Ac
 | [CVE-2026-118692](https://www.cve.org/CVERecord?id=CVE-2026-118692) | CherryTree | OS command injection via the custom web link action |
 | [CVE-2026-123095](https://www.cve.org/CVERecord?id=CVE-2026-123095) | mpv | Playlist entry injection via `ytdl_hook` newlines |
 | [CVE-2026-120252](https://www.cve.org/CVERecord?id=CVE-2026-120252) | imagecodecs | Stack buffer overflow in the lossless JPEG decoder |
+| [CVE-2026-160222](https://www.cve.org/CVERecord?id=CVE-2026-160222) | kotori&nbsp;(daq-tools) | Unauthenticated remote code execution via the HTTP export API from/to parameters passed to eval() |
 
 Every CVE and advisory, with database links: [r3vpwnx/security-research](https://github.com/r3vpwnx/security-research#cves).
 
